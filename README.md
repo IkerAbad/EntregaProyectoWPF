@@ -10,7 +10,7 @@ Proyecto de entrega de WPF del ciclo de DAM (noviembre de 2022). Es una aplicaci
 
 ## Cómo abrirlo
 
-Necesita Windows y Visual Studio con la carga de trabajo de escritorio de .NET. Abre `EntregaProyectoWPF.sln` y ejecútalo. No lo he compilado desde el entorno en el que escribí este README, así que no puedo garantizar que compile sin tocar nada.
+Necesita Windows y Visual Studio con la carga de trabajo de escritorio de .NET. Abre `EntregaProyectoWPF.sln` y ejecútalo. GitHub Actions lo compila en cada cambio.
 
 ---
 
@@ -26,4 +26,4 @@ WPF hand-in project from my DAM vocational course (November 2022). A desktop app
 
 ## Opening it
 
-It needs Windows and Visual Studio with the .NET desktop workload. Open `EntregaProyectoWPF.sln` and run it. I could not compile it in the environment where I wrote this README, so I can't guarantee it builds untouched.
+It needs Windows and Visual Studio with the .NET desktop workload. Open `EntregaProyectoWPF.sln` and run it. GitHub Actions builds it on every change.
